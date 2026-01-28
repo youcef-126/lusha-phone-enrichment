@@ -1,0 +1,8 @@
+name = "lusha-phone-enrichment"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+# Environment variables are set via wrangler secret / dashboard
+# Required secrets:
+# - HUBSPOT_TOKEN
+# - LUSHA_API_KEY
